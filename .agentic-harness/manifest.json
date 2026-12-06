@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "release": {
+    "version": "1.6.5",
+    "digest": "9b771bfee44ee3a12b7c9596df77679ade014e1349e11011ac5f8952de4ba9a3"
+  },
+  "installedAt": "2026-12-06T04:36:59.287Z",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "blockHash": "eb22121f160191fe40f6dac1a4ac0e8b194a8d00b2b269b91f4da303a7b51c80",
+      "created": false,
+      "before": "\n",
+      "after": "\n"
+    }
+  ],
+  "aliases": [],
+  "claudeViaImport": true
+}
